@@ -1,3 +1,0 @@
-Put fea-impact images in this folder (JPG or PNG, under ~1 MB each).
-Then paste the path, e.g. /assets/img/fea-impact/your-file.jpg, into the matching project file in _projects/.
-You can delete this note once you've added images.
