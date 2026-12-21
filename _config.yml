@@ -9,10 +9,8 @@ description: >-
   Portfolio of Aaron Rivas, Mechanical Engineering student at UTEP (Dec 2027)
   with minors in Chemistry and Mathematics. Mechatronics, controls, FEA and CFD projects.
 
-# Your site's address.
-#   - Before you buy a domain:  https://aaron-rivas.github.io
-#   - After the custom domain works, change it to e.g. https://aaronrivas.com
-url: "https://aaron-rivas.github.io"
+# Your site's address (the custom domain). aaron-rivas.github.io redirects here.
+url: "https://aaronrivas.dev"
 baseurl: ""   # leave empty
 
 # --- Contact & links (shown in the header buttons and footer) ---
