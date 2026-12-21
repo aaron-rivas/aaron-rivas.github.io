@@ -1,0 +1,4 @@
+# About section on the home page. Each line under "paragraphs" is one paragraph.
+paragraphs:
+  - "I'm a Mechanical Engineering student at The University of Texas at El Paso (graduating December 2027) with minors in Chemistry and Mathematics and a 4.0 GPA."
+  - "I like projects where mechanical design, electronics and code meet: tendon-driven robotics, closed-loop control and simulation-driven design. I also teach Dynamics as an undergraduate TA, and I run a branded e-commerce store end to end."

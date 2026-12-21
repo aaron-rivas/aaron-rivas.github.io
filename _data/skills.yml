@@ -1,0 +1,9 @@
+# Skills on the home page. Add or remove items freely.
+- label: Engineering software
+  items: [Autodesk Fusion, ANSYS Mechanical, ANSYS Fluent, Simulink, Arduino IDE, Mathematica]
+
+- label: Languages
+  items: [MATLAB, C/C++, Python, Liquid, HTML/CSS]
+
+- label: Methods
+  items: [FEA, CFD, PID control, FDM 3D printing, CNC machining, Soldering]

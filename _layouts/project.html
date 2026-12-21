@@ -1,0 +1,67 @@
+---
+layout: default
+---
+<article class="project">
+  <a class="back" href="{{ '/#projects' | relative_url }}">&larr; All projects</a>
+
+  <header class="project-header">
+    {% if page.date_range %}<p class="eyebrow">{{ page.date_range }}</p>{% endif %}
+    <h1>{{ page.title }}</h1>
+    <p class="lede">{{ page.summary }}</p>
+    {% if page.award and page.award != "" %}<p class="award">{{ page.award }}</p>{% endif %}
+    {% if page.tags %}
+    <ul class="tags">{% for t in page.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+    {% endif %}
+  </header>
+
+  {% if page.youtube_id and page.youtube_id != "" %}
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ page.youtube_id }}?rel=0"
+            title="{{ page.title }} video" loading="lazy"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen></iframe>
+  </div>
+  {% elsif page.hero_image and page.hero_image != "" %}
+  <figure class="hero-media">
+    <img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_alt | default: page.title }}">
+  </figure>
+  {% endif %}
+
+  {% if page.stats and page.stats.size > 0 %}
+  <dl class="stats">
+    {% for s in page.stats %}
+    <div><dt>{{ s.value }}</dt><dd>{{ s.label }}</dd></div>
+    {% endfor %}
+  </dl>
+  {% endif %}
+
+  {% if page.role and page.role != "" %}
+  <section class="role">
+    <h2>My role</h2>
+    <p>{{ page.role }}</p>
+  </section>
+  {% endif %}
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  {% assign shown = page.gallery | where_exp: "item", "item.src != ''" %}
+  {% if shown.size > 0 %}
+  <section class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      {% for item in shown %}
+      <figure>
+        <a href="{{ item.src | relative_url }}" target="_blank" rel="noopener">
+          <img src="{{ item.src | relative_url }}" alt="{{ item.caption }}" loading="lazy">
+        </a>
+        {% if item.caption %}<figcaption>{{ item.caption }}</figcaption>{% endif %}
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <a class="back bottom" href="{{ '/#projects' | relative_url }}">&larr; All projects</a>
+</article>

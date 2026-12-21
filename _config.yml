@@ -1,0 +1,57 @@
+# =====================================================================
+#  SITE SETTINGS — this is the main file you edit for your personal info
+#  After any change here, GitHub rebuilds the site in about 1 minute.
+# =====================================================================
+
+title: Aaron Rivas
+tagline: Mechanical engineering student building mechatronic systems, controls and simulations.
+description: >-
+  Portfolio of Aaron Rivas, Mechanical Engineering student at UTEP (Dec 2027)
+  with minors in Chemistry and Mathematics. Mechatronics, controls, FEA and CFD projects.
+
+# Your site's address.
+#   - Before you buy a domain:  https://aaron-rivas.github.io
+#   - After the custom domain works, change it to e.g. https://aaronrivas.com
+url: "https://aaron-rivas.github.io"
+baseurl: ""   # leave empty
+
+# --- Contact & links (shown in the header buttons and footer) ---
+author:
+  name: Aaron Rivas
+  location: El Paso, TX
+  email: aaronir2004@gmail.com
+  linkedin: https://www.linkedin.com/in/aaron-rivas-simental
+  github: https://github.com/aaron-rivas
+
+# Path to your resume PDF. Upload the new version with this exact file name
+# into assets/resume/ to replace the old one.
+resume: /assets/resume/Aaron_Rivas_Resume.pdf
+
+# Optional headshot. Upload to assets/img/profile/ and put the path here,
+# e.g. /assets/img/profile/headshot.jpg  — leave "" to hide it.
+photo: ""
+
+# One line under your name on the home page.
+status: Seeking a Summer 2027 internship in mechanical design, mechatronics or controls.
+
+# ---------------------------------------------------------------------
+#  Below this line you normally don't need to change anything.
+# ---------------------------------------------------------------------
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+
+plugins:
+  - jekyll-seo-tag
+
+markdown: kramdown
+exclude:
+  - README.md
