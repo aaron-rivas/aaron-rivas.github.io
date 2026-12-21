@@ -27,7 +27,7 @@ resume: /assets/resume/Aaron_Rivas_Resume.pdf
 
 # Optional headshot. Upload to assets/img/profile/ and put the path here,
 # e.g. /assets/img/profile/headshot.jpg  — leave "" to hide it.
-photo: ""
+photo: "/assets/img/profile/headshot.jpg"
 
 # One line under your name on the home page.
 status: Seeking a Summer 2027 internship in mechanical design, mechatronics or controls.
