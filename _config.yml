@@ -4,7 +4,11 @@
 # =====================================================================
 
 title: Aaron Rivas
-tagline: Mechanical engineering student building mechatronic systems, controls and simulations.
+# Short phrase shown in the browser tab after your name: "Aaron Rivas | Engineering Portfolio"
+tagline: Engineering Portfolio
+
+# Line under your name on the home page
+headline: Mechanical engineering student building mechatronic systems, controls and simulations.
 description: >-
   Portfolio of Aaron Rivas, Mechanical Engineering student at UTEP (Dec 2027)
   with minors in Chemistry and Mathematics. Mechatronics, controls, FEA and CFD projects.
