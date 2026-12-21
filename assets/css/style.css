@@ -145,3 +145,6 @@ h3 { font-size: 1.15rem; }
   .nav nav a { margin-left: 14px; font-size: .9rem; }
   .nav nav a:nth-child(2) { display: none; } /* hide "About" link on small screens */
 }
+
+/* Images placed inside a project write-up */
+.prose img { border: 1px solid var(--line); border-radius: 8px; margin: 8px 0 4px; }
