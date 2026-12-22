@@ -166,6 +166,7 @@ h3 { font-size: 1.15rem; }
   .nav nav a { margin-left: 14px; font-size: .9rem; }
   .nav nav a:nth-child(2) { display: none; }
   .meta-line { flex-direction: column; gap: 2px; }
+  .meta-line .label { flex-basis: auto; }
   .stats div { flex-basis: 45%; border-left: none; padding-left: 0; }
 }
 
