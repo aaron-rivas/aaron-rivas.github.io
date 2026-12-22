@@ -12,11 +12,13 @@ layout: default
     <h1>{{ site.author.name }}</h1>
     <p class="tagline">{{ site.headline }}</p>
     <p class="status">{{ site.status }}</p>
-    <div class="buttons">
+    <div class="hero-actions">
       <a class="btn primary" href="{{ site.resume | relative_url }}" target="_blank" rel="noopener">Resume (PDF)</a>
-      <a class="btn" href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="mailto:{{ site.author.email }}">Email</a>
-      <a class="btn" href="{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a>
+      <span class="text-links">
+        <a href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:{{ site.author.email }}">Email</a>
+        <a href="{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a>
+      </span>
     </div>
   </div>
 </section>
@@ -36,7 +38,7 @@ layout: default
         <p class="eyebrow">{{ p.date_range }}</p>
         <h3>{{ p.title }}</h3>
         <p>{{ p.summary }}</p>
-        {% if p.award and p.award != "" %}<p class="award small">{{ p.award }}</p>{% endif %}
+        {% if p.award and p.award != "" %}<p class="card-award">{{ p.award }}</p>{% endif %}
       </div>
     </a>
     {% endfor %}
@@ -67,7 +69,7 @@ layout: default
       <h3>Skills</h3>
       {% for group in site.data.skills %}
       <p class="skill-label">{{ group.label }}</p>
-      <ul class="tags">{% for s in group.items %}<li>{{ s }}</li>{% endfor %}</ul>
+      <p class="tags">{% for s in group.items %}<span>{{ s }}</span>{% endfor %}</p>
       {% endfor %}
 
       <h3>Honors</h3>

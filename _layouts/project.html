@@ -8,10 +8,9 @@ layout: default
     {% if page.date_range %}<p class="eyebrow">{{ page.date_range }}</p>{% endif %}
     <h1>{{ page.title }}</h1>
     <p class="lede">{{ page.summary }}</p>
-    {% if page.award and page.award != "" %}<p class="award">{{ page.award }}</p>{% endif %}
-    {% if page.tags %}
-    <ul class="tags">{% for t in page.tags %}<li>{{ t }}</li>{% endfor %}</ul>
-    {% endif %}
+    {% if page.award and page.award != "" %}<p class="meta-line"><span class="label">Award</span>{{ page.award }}</p>{% endif %}
+    {% if page.role and page.role != "" %}<p class="meta-line"><span class="label">Role</span>{{ page.role }}</p>{% endif %}
+    {% if page.tags %}<p class="meta-line"><span class="label">Tools</span><span class="tags">{% for t in page.tags %}<span>{{ t }}</span>{% endfor %}</span></p>{% endif %}
   </header>
 
   {% if page.youtube_id and page.youtube_id != "" %}
@@ -35,12 +34,6 @@ layout: default
   </dl>
   {% endif %}
 
-  {% if page.role and page.role != "" %}
-  <section class="role">
-    <h2>My role</h2>
-    <p>{{ page.role }}</p>
-  </section>
-  {% endif %}
 
   <div class="prose">
     {{ content }}
