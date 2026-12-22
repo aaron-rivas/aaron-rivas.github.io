@@ -47,6 +47,10 @@ collections:
 defaults:
   - scope:
       path: ""
+    values:
+      image: /assets/img/profile/social-card.jpg   # link-preview image (LinkedIn, texts)
+  - scope:
+      path: ""
       type: projects
     values:
       layout: project
