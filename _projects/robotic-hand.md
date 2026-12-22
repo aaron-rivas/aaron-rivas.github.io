@@ -17,10 +17,10 @@ youtube_id: "pna1zPsgAxU"     # from youtu.be/pna1zPsgAxU
 stats:
   - value: "330 ms"
     label: end-to-end response (measured)
-  - value: "6"
-    label: servos (5 fingers + wrist)
-  - value: "Full"
-    label: finger range of motion
+  - value: "6 actuators"
+    label: MG996R servos driving five fingers and the wrist
+  - value: "Full range"
+    label: of motion, 0–90° at each finger joint
 
 # One or two sentences on exactly what YOU did on the team. Leave "" to hide.
 role: "I led the build end to end: I designed the parts and the tendon mechanism, selected the materials, designed and wired the circuit, assembled the hand, and wrote the documentation."
