@@ -157,6 +157,15 @@ h3 { font-size: 1.15rem; }
 .gallery img { border-radius: 8px; border: 1px solid var(--line); aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
 .gallery figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
 
+/* Portrait player for YouTube Shorts (youtube_vertical: true) */
+.video.vertical { aspect-ratio: 9 / 16; width: 100%; max-width: 340px; margin-left: auto; margin-right: auto; }
+
+/* Two photos side by side in a write-up */
+.photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 20px 0; }
+.photo-pair figure { margin: 0; }
+.photo-pair img { width: 100%; margin: 0; }
+.photo-pair figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
+
 /* ---------- Phones ---------- */
 @media (max-width: 760px) {
   body { font-size: 16px; }
