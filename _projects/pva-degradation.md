@@ -3,7 +3,7 @@
 published: true
 
 title: Breaking Down PVA with Chlorine
-order: 4
+order: 5
 summary: An organic chemistry study of whether chlorine can cut the polyvinyl alcohol chain in dried school glue, checked by NMR.
 date_range: Fall 2025
 award: ""
