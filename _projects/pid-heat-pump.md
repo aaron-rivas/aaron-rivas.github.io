@@ -3,6 +3,7 @@
 title: Closed-Loop Thermal Control for a Heat Pump
 order: 2
 summary: A Simulink heat pump model with a PID controller that cut energy use 69% versus on-off control.
+description: A Simulink heat pump model with a PID controller that cut energy use 69% versus on-off control.   # search and link previews; keep the same as summary
 date_range: Spring 2026
 award: "Best Presentation, COURI Spring 2026 Symposium"
 tags: [MATLAB, Simulink, PID control, System modeling, Stability analysis]

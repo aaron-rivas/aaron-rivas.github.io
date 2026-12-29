@@ -5,6 +5,7 @@ published: true
 title: Breaking Down PVA with Chlorine
 order: 5
 summary: An organic chemistry study of whether chlorine can cut the polyvinyl alcohol chain in dried school glue, checked by NMR.
+description: An organic chemistry study of whether chlorine can cut the polyvinyl alcohol chain in dried school glue, checked by NMR.   # search and link previews; keep the same as summary
 date_range: Fall 2025
 award: ""
 tags: [Organic synthesis, NMR, Polymer chemistry, Lab safety]

@@ -5,6 +5,7 @@ published: true
 title: Mini-Baja Seat Belt Buckle
 order: 4
 summary: A steel seat belt buckle designed for a 5 kN load, where the bolt hole turned out to matter more than the strap slot.
+description: A steel seat belt buckle designed for a 5 kN load, where the bolt hole turned out to matter more than the strap slot.   # search and link previews; keep the same as summary
 date_range: Spring 2026
 award: ""
 tags: [Autodesk Fusion, FEA, Stress concentration, Design for strength, 3D printing]

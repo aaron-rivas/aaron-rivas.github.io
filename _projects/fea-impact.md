@@ -5,6 +5,7 @@ published: true
 title: Transient Impact Response of an Aircraft Skin Panel
 order: 3
 summary: An ANSYS transient study of how edge support, material and thickness change an aircraft skin panel's response to a 5 kN impact.
+description: An ANSYS transient study of how edge support, material and thickness change an aircraft skin panel's response to a 5 kN impact.   # search and link previews; keep the same as summary
 date_range: Fall 2026
 award: ""
 tags: [ANSYS Mechanical, Transient FEA, Shell elements, Mesh convergence, Analytical verification]

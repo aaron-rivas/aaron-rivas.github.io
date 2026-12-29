@@ -3,6 +3,7 @@
 title: Vision-Based Robotic Hand
 order: 1                      # position on the home page (1 = first)
 summary: A tendon-driven robotic hand that copies an operator's hand gestures in real time from a webcam feed.
+description: A tendon-driven robotic hand that copies an operator's hand gestures in real time from a webcam feed.   # search and link previews; keep the same as summary
 date_range: Fall 2026
 award: "1st Place, Mechatronics, UTEP AME Project Showcase"
 tags: [Python, MediaPipe, Arduino, Servo control, Mechanism design, 3D printing]
