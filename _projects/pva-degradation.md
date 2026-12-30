@@ -13,7 +13,7 @@ tags: [Organic synthesis, NMR, Polymer chemistry, Lab safety]
 thumbnail: "/assets/img/pva-degradation/thumb.jpg"
 hero_image: "/assets/img/pva-degradation/scheme.svg"
 hero_alt: "Proposed reaction: a PVA chain and chlorine give one chain end with a methyl ketone and one with an aldehyde"
-youtube_id: "zRr_kYea74c"
+youtube_id: "6111z0Bb_co"
 youtube_vertical: true        # portrait player for YouTube Shorts
 
 role: "Solo project. I built the apparatus, ran the reactions and analyzed the products by NMR."
